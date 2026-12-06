@@ -3,3 +3,13 @@
 build/
 results/
 *.mod
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+*.egg-info/
+
+# Simulation output files
+/output*.dat
